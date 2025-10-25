@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GETTIT - Online Watch Shopping</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20would%20like%20to%20know%20more%20about%20your%20watches" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-home">Home</a></li>
+                        <li><a href="#" class="nav-products">Products</a></li>
+                        <li><a href="#" class="nav-categories">Categories</a></li>
+                        <li><a href="#" class="nav-brands">Brands</a></li>
+                        <li><a href="#" class="nav-about">About Us</a></li>
+                        <li><a href="#" class="nav-contact">Contact</a></li>
+                        <li><a href="#" class="nav-admin">Admin</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search for watches...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="user-actions">
+                        <a href="#" id="login-btn"><i class="fas fa-user"></i></a>
+                        <a href="#" id="cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                        <a href="https://www.instagram.com/_.gettit._?igsh=MWUxbG5uYTBlM2w3YQ==" target="_blank" title="Follow us on Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home-page">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2>Welcome to GETTIT Online Watch Shop</h2>
+                <p>Discover the perfect timepiece that matches your style. From classic to contemporary, we have watches for every occasion.</p>
+                <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20want%20to%20shop%20for%20watches!" class="btn" target="_blank">Shop Now</a>
+                <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20would%20like%20to%20know%20more%20about%20your%20watches" class="btn btn-whatsapp" target="_blank" style="margin-left: 15px;">
+                    <i class="fab fa-whatsapp"></i> Chat with Us
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="container">
+            <h2 class="section-title">Featured Watches</h2>
+            <div class="products" id="products-list">
+                <!-- Dynamic products will be rendered here by JS -->
+            </div>
+        </section>
+
+        <!-- Follow Us on Instagram Section -->
+        <section class="container">
+            <h2 class="section-title">Follow Us on Instagram</h2>
+            <div class="instagram-feed">
+                <p style="text-align: center; font-size: 18px; margin-bottom: 20px;">
+                    Check out our latest watches and collections on Instagram @_.gettit._!
+                </p>
+                <div class="categories">
+                    <div class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Instagram Post 1">
+                        </div>
+                        <div class="category-info">
+                            <h3>Luxury Collection</h3>
+                            <a href="https://www.instagram.com/_.gettit._?igsh=MWUxbG5uYTBlM2w3YQ==" class="btn btn-instagram" target="_blank" style="margin-top: 10px; padding: 8px 15px;">
+                                <i class="fab fa-instagram"></i> View on Instagram
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Instagram Post 2">
+                        </div>
+                        <div class="category-info">
+                            <h3>Smart Watches</h3>
+                            <a href="./1+.jpg" class="btn btn-instagram" target="_blank" style="margin-top: 10px; padding: 8px 15px;">
+                                <i class="fab fa-instagram"></i> View on Instagram
+                            </a>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Instagram Post 3">
+                        </div>
+                        <div class="category-info">
+                            <h3>Sports Watches</h3>
+                            <a href="https://www.instagram.com/_.gettit._?igsh=MWUxbG5uYTBlM2w3YQ==" class="btn btn-instagram" target="_blank" style="margin-top: 10px; padding: 8px 15px;">
+                                <i class="fab fa-instagram"></i> View on Instagram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 20px;">
+                    <a href="https://www.instagram.com/_.gettit._?igsh=MWUxbG5uYTBlM2w3YQ==" class="btn btn-instagram" target="_blank">
+                        <i class="fab fa-instagram"></i> Follow @_.gettit._
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="container">
+            <h2 class="section-title">Watch Categories</h2>
+            <div class="categories">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Luxury Watches">
+                    </div>
+                    <div class="category-info">
+                        <h3>Luxury Watches</h3>
+                        <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20am%20interested%20in%20Luxury%20Watches" class="btn btn-whatsapp" target="_blank" style="margin-top: 10px; padding: 8px 15px;">
+                            <i class="fab fa-whatsapp"></i> Inquire
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Smart Watches">
+                    </div>
+                    <div class="category-info">
+                        <h3>Smart Watches</h3>
+                        <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20am%20interested%20in%20Smart%20Watches" class="btn btn-whatsapp" target="_blank" style="margin-top: 10px; padding: 8px 15px;">
+                            <i class="fab fa-whatsapp"></i> Inquire
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Sports Watches">
+                    </div>
+                    <div class="category-info">
+                        <h3>Sports Watches</h3>
+                        <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20am%20interested%20in%20Sports%20Watches" class="btn btn-whatsapp" target="_blank" style="margin-top: 10px; padding: 8px 15px;">
+                            <i class="fab fa-whatsapp"></i> Inquire
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1542496658-e33a7d4d4d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Casual Watches">
+                    </div>
+                    <div class="category-info">
+                        <h3>Casual Watches</h3>
+                        <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20am%20interested%20in%20Casual%20Watches" class="btn btn-whatsapp" target="_blank" style="margin-top: 10px; padding: 8px 15px;">
+                            <i class="fab fa-whatsapp"></i> Inquire
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About GETTIT</h2>
+                        <p>GETTIT is your go-to online shop for premium watches. We specialize in a wide range of timepieces, from luxury to smart watches. Follow us on Instagram @_.gettit._ for the latest collections and contact us via WhatsApp at 9605709376 for inquiries.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About GETTIT">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Login</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" placeholder="Enter username">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter password">
+                    </div>
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    <button type="button" class="btn" id="login-submit">Login</button>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <p>Don't have an account? <a href="#">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Page -->
+    <div class="cart-page" id="cart-page">
+        <div class="container">
+            <h2 class="section-title">Your Cart</h2>
+            <div class="cart-items" id="cart-items-list">
+                <!-- Dynamic cart items -->
+            </div>
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>₹200</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="cart-total">₹200</span>
+                </div>
+                <div class="checkout-actions">
+                    <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20want%20to%20checkout%20my%20cart" class="btn" target="_blank">Checkout via WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Login Page -->
+    <div class="admin-login" id="admin-login">
+        <div class="container">
+            <div class="admin-login-form">
+                <h2>Admin Login</h2>
+                <form id="admin-login-form">
+                    <div class="form-group">
+                        <label for="admin-username">Username</label>
+                        <input type="text" id="admin-username" placeholder="Enter admin username">
+                    </div>
+                    <div class="form-group">
+                        <label for="admin-password">Password</label>
+                        <input type="password" id="admin-password" placeholder="Enter admin password">
+                    </div>
+                    <button type="button" class="btn" id="admin-login-submit">Login</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div class="admin-panel" id="admin-panel">
+        <div class="container">
+            <div class="admin-header">
+                <h2>Admin Dashboard</h2>
+                <button class="btn" id="admin-logout">Logout</button>
+            </div>
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <h3>Total Products</h3>
+                    <p id="total-products">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Orders</h3>
+                    <p>0</p>
+                </div>
+            </div>
+            <div class="admin-actions">
+                <div class="action-card" id="add-product-action">
+                    <i class="fas fa-plus"></i>
+                    <h3>Add Product</h3>
+                </div>
+            </div>
+            <div class="add-product-form" id="add-product-form">
+                <h3>Add New Product</h3>
+                <form>
+                    <input type="text" id="new-product-name" placeholder="Product Name">
+                    <input type="text" id="new-product-price" placeholder="Price (e.g., 4999)">
+                    <input type="text" id="new-product-image" placeholder="Image URL">
+                    <button type="button" class="btn" id="add-product-submit">Upload Product</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About GETTIT</h3>
+                    <p>Premium watches for every style. Follow us on Instagram for updates.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/_.gettit._?igsh=MWUxbG5uYTBlM2w3YQ==" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/919605709376?text=Hello%20GETTIT%2C%20I%20would%20like%20to%20know%20more%20about%20your%20watches" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 GETTIT. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
